@@ -24,6 +24,7 @@ Use a supported Node.js release (`^20.19`, `^22.12`, or `>=24`) and npm.
 ```bash
 npm install
 npm run dev
+
 ```
 
 ## Project checks
