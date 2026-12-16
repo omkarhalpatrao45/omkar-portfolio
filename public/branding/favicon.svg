@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">OH</title>
+  <rect width="64" height="64" rx="15" fill="#100a19"/>
+  <text x="30" y="42" fill="#f5f3ff" font-family="Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="-4" text-anchor="middle">OH<tspan fill="#a78bfa">.</tspan></text>
+</svg>

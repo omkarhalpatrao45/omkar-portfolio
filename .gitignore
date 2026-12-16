@@ -1,0 +1,33 @@
+node_modules/
+dist/
+coverage/
+.vite/
+.turbo/
+.npm-cache/
+*.tsbuildinfo
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local-only assets and browser profiles
+.local-private/
+.headless-profile*/
+
+# Logs, temporary files, and operating system metadata
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor settings (commit shared project settings only when intentionally added)
+.idea/
+.vscode/
